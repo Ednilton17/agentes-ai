@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# AI / RAG
+chroma_db/
+vector_store/
+models/
+checkpoints/
+
+# Logs
+*.log
+logs/
+
+app/__pycache__/
+tests/__pycache__/
