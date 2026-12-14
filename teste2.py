@@ -12,11 +12,14 @@ def conversa_com_historico():
             print("Encerrando a conversa.")
             break
 
-        historico.append({"role": "user", "content": pergunta})
+        historico.append({"role", "system", "content", "Responsa sempre em JSON válido"},{"role": "user", "content": pergunta})
 
         resposta = client.chat.completions.create(
             model=MODELO_RAPIDO,
-            messages=historico
+            messages=historico,
+            temperature=0,
+            max_tokens=400,
+            response_format={"type": "json_object"}
         )
         print(resposta.choices[0].message.content)
 
